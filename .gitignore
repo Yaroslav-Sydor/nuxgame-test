@@ -1,0 +1,33 @@
+# Nuxt / build
+.nuxt
+.output
+.data
+dist
+.nitro
+.cache
+
+# Dependencies
+node_modules
+
+# Logs
+logs
+*.log
+npm-debug.log*
+
+# Env
+.env
+.env.*
+!.env.example
+
+# Editor / OS
+.DS_Store
+.idea
+.vscode/*
+!.vscode/extensions.json
+
+# Tests
+coverage
+
+# PWA generated
+src/public/sw.js
+src/public/workbox-*.js

@@ -1,0 +1,32 @@
+@use 'tokens' as *;
+@use 'reset';
+
+:root {
+  --color-surface-dark: #{$color-surface-dark};
+  --color-background: #{$color-background};
+  --color-card: #{$color-card};
+  --color-card-header: #{$color-card-header};
+  --color-text: #{$color-text};
+  --color-text-muted: #{$color-text-muted};
+  --color-text-invert: #{$color-text-invert};
+  --color-input-bg: #{$color-input-bg};
+  --color-border: #{$color-border};
+  --color-primary: #{$color-primary};
+  --color-primary-hover: #{$color-primary-hover};
+  --color-primary-active: #{$color-primary-active};
+  --color-danger: #{$color-danger};
+  --color-success: #{$color-success};
+  --radius-md: #{$radius-md};
+  --shadow-card: #{$shadow-card};
+}
+
+html {
+  font-family: $font-family-base;
+  font-size: 16px;
+  color: $color-text;
+}
+
+body {
+  background-color: $color-background;
+  color: $color-text;
+}
